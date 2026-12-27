@@ -1,9 +1,9 @@
 # TXT小说下载器 · 发布仓
 
-本仓只放成品：exe、分片与自动更新清单；源码与版本历史在私有仓 Limiluna/novel-downloader。
+本仓只放成品：分片与自动更新清单；源码与版本历史在私有仓 Limiluna/novel-downloader。
 
-- `releases/NovelDownloader_v2.2.exe` — 当前版程序本体（单文件，无控制台）
-- `releases/chunks/v2.2/NN.bin` — 程序本体的 512KB 分片（更新时逐片下载、重试、拼接后整包 sha256 校验）
+- `releases/chunks/v2.2/NN.bin` — 当前版 v2.2 程序本体的 23 个 512KB 分片（更新时逐片下载、重试、拼接后整包 sha256 校验）
+- `releases/NovelDownloader_v2.1.exe` — 旧版 v2.1 整包 exe（保留）
 - `latest.json` — 自动更新清单（version / path / file / size / sha256 / notes / chunk_size / chunks）
 
 ## 自动更新
